@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="380" viewBox="0 0 440 380" role="img" aria-label="An order starts as requested. The owner approves or declines it. An approved order becomes paid once payment is confirmed, or cancelled when the deadline passes. A paid order is fulfilled when collected or posted.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle}.t{font-size:14px}.s{font-size:12px;fill:#8b949e}</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8b949e"/></marker></defs>
+<rect x=".5" y=".5" width="439" height="379" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="24" y="24" width="150" height="40" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="99" y="49" class="t" fill="#e6edf3">Requested</text>
+<path d="M174 44H304" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="238" y="36" class="s" style="text-anchor:middle">owner declines</text>
+<rect x="306" y="24" width="110" height="40" rx="6" fill="#161b22" stroke="#30363d"/><text x="361" y="49" class="t" fill="#e6edf3">Declined</text>
+<path d="M99 64V120" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="111" y="96" class="s" style="text-anchor:start">owner approves</text>
+<rect x="24" y="122" width="150" height="40" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="99" y="147" class="t" fill="#e6edf3">Approved</text>
+<path d="M174 142H304" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="238" y="134" class="s" style="text-anchor:middle">deadline passed</text>
+<rect x="306" y="122" width="110" height="40" rx="6" fill="#161b22" stroke="#30363d"/><text x="361" y="147" class="t" fill="#e6edf3">Cancelled</text>
+<path d="M99 162V218" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="111" y="194" class="s" style="text-anchor:start">payment confirmed</text>
+<rect x="24" y="220" width="150" height="40" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="99" y="245" class="t" fill="#e6edf3">Paid</text>
+<path d="M99 260V314" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="111" y="291" class="s" style="text-anchor:start">collected or posted</text>
+<rect x="24" y="316" width="150" height="40" rx="6" fill="#161b22" stroke="#3fb950"/><text x="99" y="341" class="t" fill="#e6edf3">Fulfilled</text>
+</svg>

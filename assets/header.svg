@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="276" viewBox="0 0 820 276" role="img" aria-label="Denys Skira, Software Engineer. Backend, distributed systems, platform. Birmingham, UK, open to remote, looking for backend / platform engineering roles.">
+  <defs>
+    <clipPath id="round">
+      <rect x="0.5" y="0.5" width="819" height="275" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="820" height="276" fill="#0d1117"/>
+    <rect width="820" height="38" fill="#161b22"/>
+  </g>
+  <rect x="0.5" y="0.5" width="819" height="275" rx="10" fill="none" stroke="#30363d"/>
+  <line x1="0" y1="38" x2="820" y2="38" stroke="#30363d"/>
+
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="410" y="24" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8b949e">denys@github — zsh</text>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve">
+    <text x="28" y="76"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
+    <text x="28" y="102" fill="#e6edf3" font-size="19" font-weight="600">Denys Skira</text>
+
+    <text x="28" y="142"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> cat focus.txt</tspan></text>
+    <text x="28" y="168" fill="#58a6ff">backend<tspan fill="#484f58"> · </tspan>distributed systems<tspan fill="#484f58"> · </tspan>platform</text>
+
+    <text x="28" y="208"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> status</tspan></text>
+    <text x="28" y="234" fill="#8b949e">Birmingham, UK<tspan fill="#484f58"> · </tspan>open to remote</text>
+    <text x="28" y="260" fill="#8b949e">looking for backend / platform engineering roles<tspan fill="#e6edf3" font-weight="700"> ▊</tspan></text>
+  </g>
+</svg>

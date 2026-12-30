@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="348" viewBox="0 0 440 348" role="img" aria-label="The terminal UI reads /proc, /sys and NVML live. A recorder service samples the same sources every 15 seconds into SQLite, which the terminal UI opens read-only.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle}.t{font-size:14px}.s{font-size:12px;fill:#8b949e}</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8b949e"/></marker></defs>
+<rect x=".5" y=".5" width="439" height="347" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="24" y="24" width="392" height="40" rx="6" fill="#161b22" stroke="#30363d"/><text x="220" y="49" class="t" fill="#e6edf3">/proc, /sys, NVML</text>
+<path d="M96 64V282" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="108" y="176" class="s" style="text-anchor:start">live</text>
+<path d="M306 64V110" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="318" y="92" class="s" style="text-anchor:start">every 15 s</text>
+<rect x="206" y="112" width="200" height="40" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="306" y="137" class="t" fill="#e6edf3">Recorder service</text>
+<path d="M306 152V184" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<rect x="206" y="186" width="200" height="40" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="306" y="211" class="t" fill="#e6edf3">SQLite</text>
+<path d="M306 226V282" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="318" y="258" class="s" style="text-anchor:start">read-only</text>
+<rect x="24" y="284" width="392" height="40" rx="6" fill="#161b22" stroke="#3fb950"/><text x="220" y="309" class="t" fill="#e6edf3">Terminal UI</text>
+</svg>

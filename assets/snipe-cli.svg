@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="444" viewBox="0 0 440 444" role="img" aria-label="A job posting is screened by Qwen3 4B. At a score of 2.5 or more it is evaluated by Qwen3 30B, which writes a fit report. At 3.0 or more the CV is tailored with Gemma 4 26B into a one-page PDF.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle}.t{font-size:14px}.s{font-size:12px;fill:#8b949e}</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8b949e"/></marker></defs>
+<rect x=".5" y=".5" width="439" height="443" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="24" y="24" width="200" height="40" rx="6" fill="#161b22" stroke="#30363d"/><text x="124" y="49" class="t" fill="#e6edf3">Job posting</text>
+<path d="M124 64V96" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<rect x="24" y="98" width="200" height="56" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="124" y="123" class="t" fill="#e6edf3">Screen</text><text x="124" y="141" class="s">Qwen3 4B</text>
+<path d="M124 154V200" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="136" y="182" class="s" style="text-anchor:start">score ≥ 2.5</text>
+<rect x="24" y="202" width="200" height="56" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="124" y="227" class="t" fill="#e6edf3">Evaluate</text><text x="124" y="245" class="s">Qwen3 30B MoE</text>
+<path d="M224 230H290" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<rect x="292" y="210" width="124" height="40" rx="6" fill="#161b22" stroke="#3fb950"/><text x="354" y="235" class="t" fill="#e6edf3">Fit report</text>
+<path d="M124 258V304" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<text x="136" y="286" class="s" style="text-anchor:start">score ≥ 3.0</text>
+<rect x="24" y="306" width="200" height="56" rx="6" fill="#161b22" stroke="#58a6ff"/><text x="124" y="331" class="t" fill="#e6edf3">Tailor</text><text x="124" y="349" class="s">Gemma 4 26B MoE</text>
+<path d="M124 362V386" fill="none" stroke="#8b949e" marker-end="url(#a)"/>
+<rect x="24" y="388" width="200" height="34" rx="6" fill="#161b22" stroke="#3fb950"/><text x="124" y="410" class="t" fill="#e6edf3">One-page PDF</text>
+</svg>
